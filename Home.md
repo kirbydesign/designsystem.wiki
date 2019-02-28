@@ -1,5 +1,5 @@
 Welcome to the Kirby / designsystem wiki!
 
-Table of contents
------------------
-
+What's going on with Kirby?
+---------------------------
+Have a look at the [[Kirby Guild Meeting Summaries|Kirby Guild Meeting Summaries]], to figure out what direction Kirby is going in.
