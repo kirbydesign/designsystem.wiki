@@ -13,7 +13,7 @@ This page contains a meeting summary from the Kirby Guild meeting, held on March
   - Each component has their own component, the Kirby package its own composite version (release version).
 - Get inspiration from shopify, or even more specific as https://clarity.design does it.
 - Link to zeppelin.io (Sketch-designs) from the cookbook
-- (overstreg) Tommy creates a design for buttons
+- (overstreg) Tom creates a design for buttons
   - Big challenge is DesignIt, hasn’t delivered a “fully done“-component.
 - Attacking Card as first component
   - Get it completely done
@@ -21,7 +21,7 @@ This page contains a meeting summary from the Kirby Guild meeting, held on March
   - Code samples for HTML, both for Web and {N}
 - New feature [#124](../issues/124) - Task for “Component status”-representation in Cookbook
 - New task [#125](../issues/125) – Task for clarifying how-to use Highcharts (is peer dependency enough)
-- New tasks [#126](../issues/126) - Tommy will iterate on naming of Colors and Buttons
+- New tasks [#126](../issues/126) - Tom will iterate on naming of Colors and Buttons
 
 ## Other tasks
 - Jonas creates a few new templates for clarifications, UX tasks etc.
