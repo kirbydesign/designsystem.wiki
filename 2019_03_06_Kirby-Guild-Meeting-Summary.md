@@ -20,15 +20,15 @@ The Kirby Designsystem will have an additional, 2 new "full time" (dedicated) re
 There's been an ongoing investigation task, evaluting a "common starting point" for basing "simple" UI-components on (for web-clients). The choice has been between:
 
 - using native web components (and creating our own components, where one is not present, eg. a toggle)
-- using [https://ionicframework.com/](Ionic Framework) (presenting UX mimicking the host platform)
-- using [https://material.io/design/](Material Design) / [https://material.angular.io/](Angular Material) which would provide a similar UX regardless of the host platform)
+- using [Ionic Framework](https://ionicframework.com/) (presenting UX mimicking the host platform)
+- using [Material Design](https://material.io/design/) / [Angular Material](https://material.angular.io/) which would provide a similar UX regardless of the host platform)
 
-We came to the conclusion "to go" with the **[https://ionicframework.com/](Ionic Framework)**.
+We came to the conclusion "to go" with the **[Ionic Framework](https://ionicframework.com/)**.
 
 ## Open Source licensing
 
-The Kirby Designsystem is provided under the [https://opensource.org/licenses/MIT](MIT license). When using other licensed product, in case their license conflicts with the [https://opensource.org/licenses/MIT](MIT license), they should be provided as a [https://nodejs.org/en/blog/npm/peer-dependencies/](peer dependency). 
+The Kirby Designsystem is provided under the [MIT license](https://opensource.org/licenses/MIT). When using other licensed product, in case their license conflicts with the [MIT license](https://opensource.org/licenses/MIT), they should be provided as a [peer dependency](https://nodejs.org/en/blog/npm/peer-dependencies/). 
 
-[https://www.highcharts.com/](Highcharts) is also provided through the same mechanism, although their licensing policy does dictate when a "end produc"t uses their chart (even open source), a license must be acquired. Hence, we need to acquire an Open Source license for the [https://cookbook.kirby.design](Kirby Cookbook). 
+[Highcharts](https://www.highcharts.com/) is also provided through the same mechanism, although their licensing policy does dictate when a "end product" uses their chart (even open source), a license must be acquired. Hence, we need to acquire an Open Source license for the [Kirby Cookbook](https://cookbook.kirby.design). 
 
-A task of acquiring a license, has been created (see [../issues/135](#135)).
+A task of acquiring a license, has been created (see [#135](../issues/135)).
