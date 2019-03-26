@@ -7,6 +7,7 @@ The following list is a top-down (newest first) list of all meeting summaries, f
 
 - [[March 26th, 2019|2019_03_26_Kirby Guild Meeting Summary]]
 - [[March 19th, 2019|2019_03_19_Kirby Guild Meeting Summary]]
+- [[March 12th, 2019|2019_03_12_Kirby Guild Meeting Summary]]
 - [[March 6th, 2019|2019_03_06_Kirby Guild Meeting Summary]]
 - [[March 1st, 2019|2019_03_01_Kirby Guild Meeting Summary]]
 
