@@ -8,7 +8,7 @@ This meeting had a focus of the "Design System Language" (DSL) and The Kirby Eco
 
 Alpha-omega is conveying the purpose of the elements, align the terminology. An example is the case, you’re showing a segmented list, with each segment having rounded corners… This can, however, also be perceived as a couple of cards, containing lists – with Labels separating them.
 
-![Kirby Designsystem](../images/kirby-designsystem-whiteboard.png)
+[[images/kirby-designsystem-whiteboard.png]]
 
 - Kirby UX (Sketch and Keplin)
 - Kirby Components (Actual implementation of stuff, CSS, HTML / XML and TS)
