@@ -3,6 +3,11 @@ List of Meeting Summaries
 
 The following list is a top-down (newest first) list of all meeting summaries, for Kirby Guild meetings.
 
+# 2019
+
+## April
+- [[April 3rd, 2019|2019_04_03_Kirby Guild Meeting Summary]]
+
 ## March
 
 - [[March 26th, 2019|2019_03_26_Kirby Guild Meeting Summary]]
