@@ -31,4 +31,4 @@ This page contains a meeting summary from the Kirby Guild meeting, held on April
     - Use the one in Zeplin’s Styleguide, not the one in the dashboard (that’s for UX’ers only)
 - Since all of the above are now “Done” (from the UX’ers perspective), we need to start implementing them into Kirby.
 
-We didn't get around to talk about naming (in regards to atoms / molecules) or testing, even though that was part of the agenda. We'll take this "online
+We didn't get around to talk about naming (in regards to atoms / molecules) or testing, even though that was part of the agenda. We'll take this "online".
