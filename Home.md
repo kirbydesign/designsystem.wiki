@@ -6,4 +6,4 @@ Have a look at the [[Kirby Guild Meeting Summaries|Kirby Guild Meeting Summaries
 
 Miscellaneous
 -------------
-- [[Pull Request Review Guidelines|PR_Review_Guidelines]]
+- [[Pull Request Review Guidelines|Pull Request Review Guidelines]]
