@@ -1,7 +1,9 @@
 # Your one-stop shop for becoming a good contributor! 
 The following articles can help you become a _good_ contributor. They document our toughts and opinions on various matters ranging from how to write a good and easily understandable issue to how to write good tests that effectively communicate intent.  
 
-It is very important for us to say that other ways of doing things are not wrong - but a project of this size requires some consistency in the way we cooperate in order to be manageable. Ultimately it will help you save some time getting from a new issue to a merged PR.
+It is very important for us to say that other ways of doing things are not wrong - but a project of this size requires some consistency in the way we cooperate in order to be manageable. 
+
+Ultimately it will help you save some time getting from a new issue to a merged PR.
 
 If you have not already taken a look at the contribution guidelines - you should so: [here](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md). 
 
