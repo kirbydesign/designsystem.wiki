@@ -2,7 +2,7 @@
 For help on usage & contribution follow this [link](https://github.com/kirbydesign/designsystem/tree/master/.github/SUPPORT.md). If you want to contribute have a look at the [contribution guidelines](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md).
 
 ### Your one-stop shop for becoming a good contributor! 
-The following articles can help you become a _good_ contributor. They document our toughts and opinions on various matters ranging from how to write a good and easily understandable issue to how to write good tests that effectively communicate intent.  
+The following articles can help you become a _good_ contributor. They document our toughts and opinions on contribution related topics.  
 
 #### [[The Good: Issue| The Good: Issue]]
 #### [[The Good: Branch | The Good: Branch]]
