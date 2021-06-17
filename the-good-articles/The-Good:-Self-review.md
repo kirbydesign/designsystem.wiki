@@ -34,4 +34,4 @@ From the perspective of a reviewer, ask yourself:
 
 * Is it obvious what the changes made in the pull request are and what the result of merging the pull request will be?
 * Is the issue solved by the changes? Read the issue description and the tech refinement comment(s) again to confirm you have solved the issue.
-* Does the [pull request](#pull-request) description contain the appropriate information necessary to perform a code review?
+* Does the [pull request](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Pull-request) description contain the appropriate information necessary to perform a code review?
