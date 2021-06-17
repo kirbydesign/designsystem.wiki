@@ -4,7 +4,7 @@ You may have encountered statements like
 
 We agree. Apart from acting as checkpoints, good commits support collaboration by providing an overview of your changes and make navigating them easy. But only as long the commits are good.
 
-### The good commit follows Git best practices
+## The good commit follows Git best practices
 
 You are encouraged to follow commonly adopted Git best practices. We would especially like to highlight:
 
@@ -21,7 +21,7 @@ You are encouraged to follow commonly adopted Git best practices. We would espec
     - In case something happens to your machine it reduces the amount of work lost
     - Makes it easier to hand over the issue to other developers if needed
 
-### The good commit has good commit messages
+## The good commit has good commit messages
 
 > Keep in mind: [This](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) &middot; [has](https://www.git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#_commit_guidelines) &middot; [all](https://github.com/torvalds/subsurface-for-dirk/blob/master/README.md#contributing) &middot; [been](http://who-t.blogspot.co.at/2009/12/on-commit-messages.html) &middot; [said](https://github.com/erlang/otp/wiki/writing-good-commit-messages) &middot; [before](https://github.com/spring-projects/spring-framework/blob/30bce7/CONTRIBUTING.md#format-commit-messages)
 >
@@ -37,7 +37,7 @@ Ideally, a good commit message will be structured into three parts:
 
 The most important part is the subject line. The message body should be used if elaboration is necessary. We rarely use a closing line, but if you want to add useful meta-data related to your commit &ndash; such as GitHub issue number and co-author names &ndash; this is where to put it.
 
-#### A good subject line
+### A good subject line
 
 * will complete the sentence "If applied, this commit will..."
 * is written in [imperative mood](https://www.thoughtco.com/imperative-mood-grammar-1691151) (_Fix_, not ~~_Fixed_~~, ~~_Fixes_~~ etc.)
@@ -78,7 +78,7 @@ Good verbs to use as the first word of your subject line:
 
 > ~~fix code review comments~~
 
-#### A good message body
+### A good message body
 
 We don't often use message bodies, but we encourage you to do so if you need to elaborate on your changes. Here is some pointers on how to write a good one:
 
@@ -87,7 +87,7 @@ We don't often use message bodies, but we encourage you to do so if you need to 
 * Be aware that if you need to write a lot in the message body it may also be a sign of too many changes in one commit.
 * Wrap lines in the message body at 72 characters
 
-### Read more about good commits
+## Read more about good commits
 
 For more on good git commits, see (among _many_ other):
 
