@@ -1,2 +1,6 @@
-* [[Home|Home]]
-* [[Kirby Guild Meeting Summaries|Kirby Guild Meeting Summaries]]
+#### [[The Good: Issue| The Good: Issue]]
+#### [[The Good: Branch | The Good: Branch]]
+#### [[The Good: Commit | The Good: Commit ]]
+#### [[The Good: Self-review | The Good: Self-review]]
+#### [[The Good: Pull-request |  The Good: Pull-request ]]
+#### [[The Good: Test | The Good: Test]]
