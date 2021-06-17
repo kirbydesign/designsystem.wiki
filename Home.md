@@ -1,9 +1,1 @@
-Welcome to the Kirby / designsystem wiki!
-
-What's going on with Kirby?
----------------------------
-Have a look at the [[Kirby Guild Meeting Summaries|Kirby Guild Meeting Summaries]], to figure out what direction Kirby is going in.
-
-Miscellaneous
--------------
-- [[Pull Request Review Guidelines|Pull Request Review Guidelines]]
+Please have a look at the sidebar to the right (or below this box if you're viewing this on a small screen) 😄
