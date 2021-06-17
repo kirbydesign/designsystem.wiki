@@ -15,7 +15,7 @@ Examples:
 
 The issue type and id can be found on the [issues page](https://github.com/kirbydesign/designsystem/issues).
 
-# # INSERT IMAGE HERE
+## INSERT IMAGE HERE
 ![](images/how-to-find-issue-type-and-id.png)
 
 The name part should give an idea of what the changes in the branch is related to, without having to look up the issue. 
@@ -24,7 +24,7 @@ As of now, Kirby does not utilise any advanced branching strategies. We always b
 
 You should now be ready to create a _good_ branch that follows our branch naming convention. But if you are interested in why we have decided on this convention - read on. 
 
-### Why this branch naming convention?
+## Why this branch naming convention?
 
 While a branch is ephemeral, we believe it is important to have informative and consistent naming in order to: 
 
