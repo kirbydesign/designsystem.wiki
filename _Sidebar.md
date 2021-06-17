@@ -4,12 +4,12 @@ For help on usage & contribution follow this [link](https://github.com/kirbydesi
 ### Your one-stop shop for becoming a good contributor! 
 The following articles can help you become a _good_ contributor. They document our toughts and opinions on contribution related topics.  
 
-#### [[The Good: Issue| The Good: Issue]]
-#### [[The Good: Branch | The Good: Branch]]
-#### [[The Good: Commit | The Good: Commit ]]
-#### [[The Good: Self-review | The Good: Self-review]]
-#### [[The Good: Pull-request |  The Good: Pull-request ]]
-#### [[The Good: Test | The Good: Test]]
+* [[The Good: Issue| The Good: Issue]]
+* [[The Good: Branch | The Good: Branch]]
+* [[The Good: Commit | The Good: Commit ]]
+* [[The Good: Self-review | The Good: Self-review]]
+* [[The Good: Pull-request |  The Good: Pull-request ]]
+* [[The Good: Test | The Good: Test]]
 
 Other ways of doing things are not wrong - however a project of this size requires consistency in the way we cooperate to be manageable. 
 
