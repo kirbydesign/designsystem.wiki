@@ -4,7 +4,7 @@ Well first of all, a good pull request can help reduce how long it takes for you
 
 Secondly a good pull request is more than just a tool for code reviews - it documents the process of reaching a satisfactory implementation as well as toughts and discussion surrounding this. 
 
-The rules that applies for writing a [good issue](#issue) also applies for writing a good description for your pull request.
+The rules that applies for writing a [good issue](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue) also applies for writing a good description for your pull request.
 But more importantly a pull request includes commits containing code changes that you want to merge with the main branch, which means there are a few more points to keep in mind, when constructing a good pull request. 
 
 Before going through these however - we want to remind you to take ownership of your pull requests. 
@@ -17,11 +17,11 @@ Every pull request that is created should solve _one_ existing [Github issue](ht
 There might be cases where the changes in a pull request naturally solves multiple issues, often caused by them being related one way or another. This is the exception, not the rule. 
 Striving for the scope of a pull request to be one issue, makes the task of reviewing it more manageable.
 
-If you are not able to reference any specific issue; it is unfortunately an indicator that you have not followed [the process of contributing](#the-process-of-contributing). For example when filling in the `This PR closes # (reference issue number here)` part of the pull request or when following the branch naming convention outlined in [The Good: Branch](#branch).
+If you are not able to reference any specific issue; it is unfortunately an indicator that you have not followed [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing). For example when filling in the `This PR closes # (reference issue number here)` part of the pull request or when following the branch naming convention outlined in [The Good: Branch](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Branch).
 
 We do not wish for pull requests that have no related issue to be submitted, as this means no refinement has taken place and there might be no agreement on whether the suggested changes should be part of Kirby. If it is submitted anyways, it will most likely be closed without being merged.  
 
-Should you find yourself in that situation and want to salvage as much of your work as possible: create an issue following [the process of contributing](#the-process-of-contributing) and make changes to your pull request as necessary.
+Should you find yourself in that situation and want to salvage as much of your work as possible: create an issue following [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing) and make changes to your pull request as necessary.
 
 ## The good pull request has a title worthy of the changelog
 
@@ -46,9 +46,9 @@ Example titles that are worthy of the changelog:
 
 ## The good pull request uses the template
 
-As with writing [good issues](#issue), do not ignore the template text when creating a pull request. 
+As with writing [good issues](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue), do not ignore the template text when creating a pull request. 
 
-It provides a checklist to help you follow [the process of contributing](#the-process-of-contributing), ease collaboration by providing structure and reminds you to provide information the reviewer might be looking for. 
+It provides a checklist to help you follow [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing), ease collaboration by providing structure and reminds you to provide information the reviewer might be looking for. 
 
 Filling out the following part of the template properly, will cause the related issue to be closed automatically once the pull request has been merged: 
 
@@ -64,7 +64,7 @@ If the pull request solves more than one issue also mention these, such that the
 
 ## The good pull request has a logical commit history
 
-Maintaining a logical commit history constructed using [good commits](#commit) helps the reviewer easily get an overview and understanding of the changes contained in a pull request.
+Maintaining a logical commit history constructed using [good commits](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Commit) helps the reviewer easily get an overview and understanding of the changes contained in a pull request.
 
 If you are having trouble maintaining a clean commit history, you could consider writing [pre-emptive commit comments](https://arialdomartini.wordpress.com/2012/09/03/pre-emptive-commit-comments/). This consists of writing down the commit comment, before writing your code. This can help you stay focused on a single task at a time. 
 
@@ -101,7 +101,7 @@ Either refactor the code to make it more readable or add clarifying comments in 
 
 ## The good pull request is closed when there is no need for it
 
-As with the [good issue](#issue), the good pull request is closed when there is no need for it, in order to reduce clutter. 
+As with the [good issue](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue), the good pull request is closed when there is no need for it, in order to reduce clutter. 
 
 Therefore if it is clear that the changes will not be merged with the main branch - close it. 
 It can always be reopened if it was a mistake.
