@@ -53,7 +53,7 @@ If this was not included and a branch is created for which a pull request is nev
 It also functions as a reminder for contributors to only work on one issue per branch. 
 
 If a contributor is working on something for which no issue has been submitted, they will not be able to follow the naming convention. 
-This hopefully nudges them towards creating a [good issue](#issue) and follow [the process of contributing](#the-process-of-contributing).
+This hopefully nudges them towards creating a [good issue](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue) and follow [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing).
 </dd>
 
 <dt>Name</dt>
