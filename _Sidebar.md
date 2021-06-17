@@ -7,7 +7,7 @@ Ultimately it will help you save some time getting from a new issue to a merged 
 
 If you have not already taken a look at the contribution guidelines - you should so: [here](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md). 
 
-## Documentation of toughts & opinions
+## Articles for _good_ contributions
 ### [[The Good: Issue| The Good: Issue]]
 ### [[The Good: Branch | The Good: Branch]]
 ### [[The Good: Commit | The Good: Commit ]]
