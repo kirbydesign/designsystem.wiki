@@ -3,7 +3,7 @@
 ### Your one-stop shop for becoming a good contributor! 
 The following articles can help you become a _good_ contributor. They document our toughts and opinions on contribution related topics.  
 
-#### Articles
+#### 📖 Articles
 * [[The Good: Issue| The Good: Issue]]
 * [[The Good: Branch | The Good: Branch]]
 * [[The Good: Commit | The Good: Commit ]]
