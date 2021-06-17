@@ -15,7 +15,6 @@ Examples:
 
 The issue type and id can be found on the [issues page](https://github.com/kirbydesign/designsystem/issues).
 
-## INSERT IMAGE HERE
 ![](images/how-to-find-issue-type-and-id.png)
 
 The name part should give an idea of what the changes in the branch is related to, without having to look up the issue. 
