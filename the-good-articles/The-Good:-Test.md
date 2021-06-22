@@ -139,7 +139,7 @@ Have a look at the following two examples and ask yourself which one is easiest 
 Is it the first example which follows none of the above points or the second one that follows all of them?
 
 ```javascript 
-// BAD EXAMPLE - DON'T FORMAT TESTS LIKE THIS!
+// ❌ BAD EXAMPLE - DON'T FORMAT TESTS LIKE THIS!
 describe('ListHelper function: OnLoadOnDemand', () => {
   let listHelper: ListHelper;
   let component: ListComponent;
@@ -165,7 +165,7 @@ describe('ListHelper function: OnLoadOnDemand', () => {
 ```
 
 ```javascript 
-// GOOD EXAMPLE - DO FORMAT TESTS LIKE THIS!
+// ✅ GOOD EXAMPLE - DO FORMAT TESTS LIKE THIS!
 describe('ListHelper function: OnLoadOnDemand', () => {
   let listHelper: ListHelper; 
   let component: ListComponent; 
