@@ -327,7 +327,7 @@ Using the `done` function might send you straight to [callback hell](https://ima
 
 When using `fakeAsync` remember to not mix it with the `done` function or the `async` / `await` syntax. Using `fakeAsync` we want to simulate that time is passing - not actually wait for the time to pass. 
 
-### The good test uses ionicModuleForTest instead of IonicModule
+## The good test uses ionicModuleForTest instead of IonicModule
 
 When working with Ionic you might have to import the `IonicModule` as part of your `createComponent` or `createHost` factory.   
 Here you should use the [ `TestHelper` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/testing/test-helper.ts) property `ionicModuleForTest` like so: 
