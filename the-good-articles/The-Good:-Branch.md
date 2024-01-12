@@ -19,7 +19,7 @@ The issue type and id can be found on the [issues page](https://github.com/kirby
 
 The name part should give an idea of what the changes in the branch is related to, without having to look up the issue. 
 
-As of now, Kirby does not utilise any advanced branching strategies. We always branch out from `master` and request that the new branch is merged back into `master` using a PR; no matter the issue type.
+As of now, Kirby does not utilise any advanced branching strategies. We always branch out from `develop` and request that the new branch is merged back into `develop` using a PR; no matter the issue type.
 
 You should now be ready to create a _good_ branch that follows our branch naming convention. But if you are interested in why we have decided on this convention - read on. 
 
@@ -53,7 +53,7 @@ If this was not included and a branch is created for which a pull request is nev
 It also functions as a reminder for contributors to only work on one issue per branch. 
 
 If a contributor is working on something for which no issue has been submitted, they will not be able to follow the naming convention. 
-This hopefully nudges them towards creating a [good issue](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue) and follow [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing).
+This hopefully nudges them towards creating a [good issue](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue) and follow [the process of contributing](https://github.com/kirbydesign/designsystem/blob/develop/.github/CONTRIBUTING.md).
 </dd>
 
 <dt>Name</dt>
