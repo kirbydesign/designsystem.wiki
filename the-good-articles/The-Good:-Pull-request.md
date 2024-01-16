@@ -17,11 +17,11 @@ Every pull request that is created should solve _one_ existing [Github issue](ht
 There might be cases where the changes in a pull request naturally solves multiple issues, often caused by them being related one way or another. This is the exception, not the rule. 
 Striving for the scope of a pull request to be one issue, makes the task of reviewing it more manageable.
 
-If you are not able to reference any specific issue; it is unfortunately an indicator that you have not followed [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing). For example when filling in the `This PR closes # (reference issue number here)` part of the pull request or when following the branch naming convention outlined in [The Good: Branch](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Branch).
+If you are not able to reference any specific issue; it is unfortunately an indicator that you have not followed [the process of contributing](https://github.com/kirbydesign/designsystem/blob/develop/.github/CONTRIBUTING.md#the-process-of-contributing). For example when filling in the `This PR closes # (reference issue number here)` part of the pull request or when following the branch naming convention outlined in [The Good: Branch](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Branch).
 
 We do not wish for pull requests that have no related issue to be submitted, as this means no refinement has taken place and there might be no agreement on whether the suggested changes should be part of Kirby. If it is submitted anyways, it will most likely be closed without being merged.  
 
-Should you find yourself in that situation and want to salvage as much of your work as possible: create an issue following [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing) and make changes to your pull request as necessary.
+Should you find yourself in that situation and want to salvage as much of your work as possible: create an issue following [the process of contributing](https://github.com/kirbydesign/designsystem/blob/develop/.github/CONTRIBUTING.md#the-process-of-contributing) and make changes to your pull request as necessary.
 
 ## The good pull request has a title worthy of the changelog
 
@@ -48,7 +48,7 @@ Example titles that are worthy of the changelog:
 
 As with writing [good issues](https://github.com/kirbydesign/designsystem/wiki/The-Good%3A-Issue), do not ignore the template text when creating a pull request. 
 
-It provides a checklist to help you follow [the process of contributing](https://github.com/kirbydesign/designsystem/tree/master/.github/CONTRIBUTING.md#the-process-of-contributing), ease collaboration by providing structure and reminds you to provide information the reviewer might be looking for. 
+It provides a checklist to help you follow [the process of contributing](https://github.com/kirbydesign/designsystem/blob/develop/.github/CONTRIBUTING.md#the-process-of-contributing), ease collaboration by providing structure and reminds you to provide information the reviewer might be looking for. 
 
 Filling out the following part of the template properly, will cause the related issue to be closed automatically once the pull request has been merged: 
 
