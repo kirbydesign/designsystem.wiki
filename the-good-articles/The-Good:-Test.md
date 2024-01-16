@@ -16,7 +16,7 @@ The following is not a guide on how to use these tools (if you are not familiar 
 
 In Kirby we seperate integration tests from unit tests - so make sure to know which kind of testing you are doing before writing them. 
 
-Unit tests are located in `*.spec.ts` files such as [ `button.component.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/components/button/button.component.spec.ts) and integration tests in `*.spec.integration.ts` files such as [ `button.component.integration.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/components/button/button.component.integration.spec.ts).
+Unit tests are located in `*.spec.ts` files such as [ `button.component.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/develop/libs/designsystem/button/src/button.component.spec.ts) and integration tests in `*.spec.integration.ts` files such as [ `button.component.integration.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/develop/libs/designsystem/button/src/button.component.integration.spec.ts).
 
 Remember that unit tests test a single unit - so if you find yourself relying on other components or functions without them being mocked or stubbed, then you are most likely writing an integration test. 
 
@@ -93,7 +93,7 @@ This also reduces the likeliness of forgetting to correct the test description, 
 
 Following the [AAA pattern](https://medium.com/@pjbgf/title-testing-code-ocd-and-the-aaa-pattern-df453975ab80) makes your tests well structured and easy to understand. 
 
-An example of this pattern can be found in the file [ `list-helper.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/components/list/helpers/list-helper.spec.ts): 
+An example of this pattern can be found in the file [ `list-helper.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/develop/libs/designsystem/list/src/helpers/list-helper.spec.ts): 
 
 ```javascript
 it('should emit load more event, if load on demand is enabled and is not loading', () => {
@@ -279,7 +279,7 @@ testScenarios.forEach((scenario) => {
 });
 ```
 
-This generates a total of 9 tests for us, but we only had to write 3! This is actually a simplified example taken from [ `button.component.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/components/button/button.component.spec.ts). In the actual file 9 tests are written; resulting in 27 tests being created programatically.
+This generates a total of 9 tests for us, but we only had to write 3! This is actually a simplified example taken from [ `button.component.spec.ts` ](https://github.com/kirbydesign/designsystem/blob/develop/libs/designsystem/button/src/button.component.spec.ts). In the actual file 9 tests are written; resulting in 27 tests being created programatically.
 
 It is less WET than writing them all out by hand but each test is still flat, structured and self-contained. Actually it often reads better as the intention is clearer and gives a better overview of what is going on.
 
@@ -330,7 +330,7 @@ When using `fakeAsync` remember to not mix it with the `done` function or the `a
 ## The good test uses ionicModuleForTest instead of IonicModule
 
 When working with Ionic you might have to import the `IonicModule` as part of your `createComponent` or `createHost` factory.   
-Here you should use the [ `TestHelper` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/testing/test-helper.ts) property `ionicModuleForTest` like so: 
+Here you should use the [ `TestHelper` ](https://github.com/kirbydesign/designsystem/blob/develop/libs/designsystem/testing/src/test-helper.ts) property `ionicModuleForTest` like so: 
 
 ```javascript
 const createComponent = createComponentFactory({
@@ -345,7 +345,7 @@ There might be files where `IonicModule` is used directly instead of `TestHelper
 
 ## The good test combines tests when appropiate
 
-In Kirby there is a [ `toHaveComputedStyle` ](https://github.com/kirbydesign/designsystem/blob/master/libs/designsystem/src/lib/testing/element-css-custom-matchers.d.ts) custom matcher defined that checks the value of CSS properties an element is rendered with, like so: 
+In Kirby there is a [ `toHaveComputedStyle` ](https://github.com/kirbydesign/designsystem/blob/develop/libs/designsystem/testing/src/element-css-custom-matchers.d.ts) custom matcher defined that checks the value of CSS properties an element is rendered with, like so: 
 
 ```javascript
 it('should render with correct border-width', () => {
